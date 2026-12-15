@@ -1,0 +1,1 @@
+[{"uid":"6afee726f3867797","name":"Login with invalid credentials","time":{"start":1797360350908,"stop":1797360361665,"duration":10757},"status":"broken","severity":"critical"},{"uid":"eb76b4bbb62a3b9d","name":"Login with valid credentials","time":{"start":1797360317261,"stop":1797360350829,"duration":33568},"status":"broken","severity":"critical"}]
